@@ -11,7 +11,10 @@
 #include "TextureManager.h"
 #include "Window.h"
 
-// TODO: Make Renderer handle all of the bindings
+// TODO:
+// 1. Make Renderer handle all of the bindings
+// 2. Add glTF support
+
 
 int main()
 {
